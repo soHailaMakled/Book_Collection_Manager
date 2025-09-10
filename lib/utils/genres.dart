@@ -1,0 +1,17 @@
+const List<String> bookGenres = [
+  'Fiction',
+  'Non-Fiction',
+  'Science Fiction',
+  'Fantasy',
+  'Mystery',
+  'Thriller',
+  'Romance',
+  'Horror',
+  'Biography',
+  'History',
+  'Poetry',
+  'Children\'s',
+  'Young Adult',
+  'Self-Help',
+  'Cooking',
+];
